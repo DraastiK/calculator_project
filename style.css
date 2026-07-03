@@ -1,0 +1,10 @@
+.buttonContainer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 120px;
+}
+
+.display  {
+    width: 115px;
+    text-align: right;
+}
