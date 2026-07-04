@@ -1,6 +1,9 @@
+
+
 .buttonContainer {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
+    justify-content: center;
     width: 120px;
 }
 
